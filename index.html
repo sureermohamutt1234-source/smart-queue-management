@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Queue Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Queue Management System</h1>
+
+  <input type="text" id="nameInput" placeholder="Enter your name">
+
+  <select id="serviceSelect">
+    <option value="">Select Service</option>
+    <option value="Banking">Banking</option>
+    <option value="Medical">Medical</option>
+    <option value="Passport">Passport</option>
+  </select>
+
+  <button id="addBtn">Join Queue</button>
+
+  <p id="message"></p>
+
+  <h3>Serve Next (Admin)</h3>
+  <select id="serveService">
+    <option value="">Select Service</option>
+    <option value="Banking">Banking</option>
+    <option value="Medical">Medical</option>
+    <option value="Passport">Passport</option>
+  </select>
+
+  <button id="serveBtn">Next</button>
+
+  <h3>Now Serving</h3>
+  <div id="current">---</div>
+
+  <h3>Queue List</h3>
+  <ul id="queueList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
